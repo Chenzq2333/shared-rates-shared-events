@@ -1,0 +1,5 @@
+model,roads,observed_zeros,expected_zeros,q025,q975,expected_violations
+jointly_fitted_zero,150,74,65.0987780387,55,76,
+full,150,74,58.6472220819,49,69,36.5628649394
+conditioned,150,74,78.1934482374,69,87,0.0000000000
+marked,150,74,75.3552869667,65,85,0.0000000000

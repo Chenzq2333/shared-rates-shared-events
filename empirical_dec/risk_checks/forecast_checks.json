@@ -1,0 +1,302 @@
+{
+  "bands": [
+    {
+      "lo": 0,
+      "hi": 0.2,
+      "previous": false,
+      "n": 461,
+      "positive": 35,
+      "observed": 0.07592190889370933,
+      "reset": 0.11043391648516018,
+      "history": 0.09583469756346942,
+      "expected_fresh": 50.91003549965885,
+      "expected_updated": 44.1797955767594
+    },
+    {
+      "lo": 0,
+      "hi": 0.2,
+      "previous": true,
+      "n": 44,
+      "positive": 5,
+      "observed": 0.11363636363636363,
+      "reset": 0.14228011342834795,
+      "history": 0.2144695779491143,
+      "expected_fresh": 6.26032499084731,
+      "expected_updated": 9.43666142976103
+    },
+    {
+      "lo": 0.2,
+      "hi": 0.4,
+      "previous": false,
+      "n": 445,
+      "positive": 117,
+      "observed": 0.26292134831460673,
+      "reset": 0.29176536143930526,
+      "history": 0.2547280563878346,
+      "expected_fresh": 129.83558584049084,
+      "expected_updated": 113.35398509258638
+    },
+    {
+      "lo": 0.2,
+      "hi": 0.4,
+      "previous": true,
+      "n": 187,
+      "positive": 77,
+      "observed": 0.4117647058823529,
+      "reset": 0.3130714597353069,
+      "history": 0.4249323294040405,
+      "expected_fresh": 58.5443629705024,
+      "expected_updated": 79.46234559855557
+    },
+    {
+      "lo": 0.4,
+      "hi": 0.6,
+      "previous": false,
+      "n": 245,
+      "positive": 97,
+      "observed": 0.39591836734693875,
+      "reset": 0.4962262657109693,
+      "history": 0.4071959998737987,
+      "expected_fresh": 121.57543509918747,
+      "expected_updated": 99.76301996908067
+    },
+    {
+      "lo": 0.4,
+      "hi": 0.6,
+      "previous": true,
+      "n": 256,
+      "positive": 146,
+      "observed": 0.5703125,
+      "reset": 0.4955571655604583,
+      "history": 0.5951131286981457,
+      "expected_fresh": 126.86263438347733,
+      "expected_updated": 152.3489609467253
+    },
+    {
+      "lo": 0.6,
+      "hi": 0.8,
+      "previous": false,
+      "n": 149,
+      "positive": 84,
+      "observed": 0.5637583892617449,
+      "reset": 0.6893606612130683,
+      "history": 0.5733194314918758,
+      "expected_fresh": 102.71473852074718,
+      "expected_updated": 85.4245952922895
+    },
+    {
+      "lo": 0.6,
+      "hi": 0.8,
+      "previous": true,
+      "n": 299,
+      "positive": 214,
+      "observed": 0.7157190635451505,
+      "reset": 0.710190746220673,
+      "history": 0.7535370832477911,
+      "expected_fresh": 212.34703311998123,
+      "expected_updated": 225.30758789108955
+    },
+    {
+      "lo": 0.8,
+      "hi": 1.0,
+      "previous": false,
+      "n": 26,
+      "positive": 19,
+      "observed": 0.7307692307692307,
+      "reset": 0.8568695204360866,
+      "history": 0.7737934493598844,
+      "expected_fresh": 22.27860753133825,
+      "expected_updated": 20.118629683356993
+    },
+    {
+      "lo": 0.8,
+      "hi": 1.0,
+      "previous": true,
+      "n": 365,
+      "positive": 344,
+      "observed": 0.9424657534246575,
+      "reset": 0.9215506505218823,
+      "history": 0.9479703605887377,
+      "expected_fresh": 336.36598744048706,
+      "expected_updated": 346.00918161488926
+    }
+  ],
+  "all_roads": [
+    {
+      "previous": false,
+      "n": 1326,
+      "positive": 352,
+      "observed": 0.2654600301659125,
+      "reset": 0.3222582220900623,
+      "history": 0.27363501177531896,
+      "expected_fresh": 427.3144024914226,
+      "expected_updated": 362.84002561407294
+    },
+    {
+      "previous": true,
+      "n": 1151,
+      "positive": 786,
+      "observed": 0.6828844483058211,
+      "reset": 0.6432496463121592,
+      "history": 0.7059641507219989,
+      "expected_fresh": 740.3803429052953,
+      "expected_updated": 812.5647374810208
+    }
+  ],
+  "by_year": {
+    "2019": [
+      {
+        "previous": false,
+        "n": 245,
+        "positive": 64,
+        "observed": 0.2612244897959184,
+        "reset": 0.3314579420382773,
+        "history": 0.2777729274558308,
+        "expected_fresh": 81.20719579937793,
+        "expected_updated": 68.05436722667855
+      },
+      {
+        "previous": true,
+        "n": 249,
+        "positive": 170,
+        "observed": 0.6827309236947792,
+        "reset": 0.6511580606065704,
+        "history": 0.7035105176795801,
+        "expected_fresh": 162.13835709103603,
+        "expected_updated": 175.17411890221544
+      }
+    ],
+    "2020": [
+      {
+        "previous": false,
+        "n": 260,
+        "positive": 55,
+        "observed": 0.21153846153846154,
+        "reset": 0.32282093108063353,
+        "history": 0.2719899516811885,
+        "expected_fresh": 83.93344208096472,
+        "expected_updated": 70.71738743710901
+      },
+      {
+        "previous": true,
+        "n": 234,
+        "positive": 155,
+        "observed": 0.6623931623931624,
+        "reset": 0.6665506351450687,
+        "history": 0.7243346049314947,
+        "expected_fresh": 155.97284862394608,
+        "expected_updated": 169.49429755396977
+      }
+    ],
+    "2021": [
+      {
+        "previous": false,
+        "n": 284,
+        "positive": 86,
+        "observed": 0.3028169014084507,
+        "reset": 0.3162755489849248,
+        "history": 0.27406373795468175,
+        "expected_fresh": 89.82225591171866,
+        "expected_updated": 77.83410157912962
+      },
+      {
+        "previous": true,
+        "n": 211,
+        "positive": 149,
+        "observed": 0.7061611374407583,
+        "reset": 0.6411892504301138,
+        "history": 0.7074171725155711,
+        "expected_fresh": 135.290931840754,
+        "expected_updated": 149.2650234007855
+      }
+    ],
+    "2022": [
+      {
+        "previous": false,
+        "n": 261,
+        "positive": 68,
+        "observed": 0.26053639846743293,
+        "reset": 0.31786920232119303,
+        "history": 0.2665023675067259,
+        "expected_fresh": 82.96386180583139,
+        "expected_updated": 69.55711791925546
+      },
+      {
+        "previous": true,
+        "n": 236,
+        "positive": 153,
+        "observed": 0.6483050847457628,
+        "reset": 0.6238664251913173,
+        "history": 0.6914276391734402,
+        "expected_fresh": 147.23247634515087,
+        "expected_updated": 163.17692284493188
+      }
+    ],
+    "2023": [
+      {
+        "previous": false,
+        "n": 276,
+        "positive": 79,
+        "observed": 0.286231884057971,
+        "reset": 0.32386828584612287,
+        "history": 0.27781540381123304,
+        "expected_fresh": 89.38764689352992,
+        "expected_updated": 76.67705145190033
+      },
+      {
+        "previous": true,
+        "n": 221,
+        "positive": 159,
+        "observed": 0.7194570135746606,
+        "reset": 0.6323336154045625,
+        "history": 0.7034134605389957,
+        "expected_fresh": 139.7457290044083,
+        "expected_updated": 155.45437477911804
+      }
+    ]
+  },
+  "gain": {
+    "conditional": {
+      "mean": 0.3626601317281973,
+      "id_se": 0.009211810192290533,
+      "n": 2477,
+      "ids": 497
+    },
+    "frequency": {
+      "mean": 0.07296008197023682,
+      "id_se": 0.017707562628253404,
+      "n": 2477,
+      "ids": 497
+    },
+    "joint": {
+      "mean": 0.43562021369843407,
+      "id_se": 0.0189761374659822,
+      "n": 2477,
+      "ids": 497
+    },
+    "occurrence": {
+      "mean": 0.0217415401302763,
+      "id_se": 0.00641815649676679,
+      "n": 2477,
+      "ids": 497
+    },
+    "positive_count": {
+      "mean": 0.051218541839960524,
+      "id_se": 0.01509759642894797,
+      "n": 2477,
+      "ids": 497
+    }
+  },
+  "traffic": {
+    "year": 2020,
+    "roads": 494,
+    "vehicle_km_per_day": [
+      13288563.213,
+      11418770.09
+    ],
+    "change_pct": -14.070694423689156,
+    "forecast": 240.2116849910787,
+    "observed_traffic_only": 232.07401864095002,
+    "observed": 210
+  }
+}

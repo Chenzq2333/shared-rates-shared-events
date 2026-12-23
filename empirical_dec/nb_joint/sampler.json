@@ -1,0 +1,86 @@
+{
+  "source_sha256": "859ea0f1d72565809bab0383011c6ad9720cf15a8b33fe46544e0f2bd3094ad4",
+  "design": {
+    "columns": [
+      "intercept",
+      "log_length_centered",
+      "log_adt_centered",
+      "class_CP",
+      "class_CL"
+    ],
+    "centers": [
+      2.6613173176407097,
+      6.149372546576725
+    ],
+    "exposure_reference": 22591.202689655172,
+    "training_count": 348
+  },
+  "nb_mixture": {
+    "logpost_modes": [
+      -658.8821304080677,
+      -658.8821304025007
+    ],
+    "successful_starts": [
+      true,
+      true
+    ],
+    "metric_eigen_min": 0.4507521601804367,
+    "metric_eigen_max": 196.8597781699238,
+    "production_acceptance_RW_and_t": [
+      [
+        0.2632495457298607,
+        0.4124351371386212
+      ],
+      [
+        0.27239115671923336,
+        0.4343537731459942
+      ],
+      [
+        0.27188067837674135,
+        0.4501482579688658
+      ],
+      [
+        0.26706631697264893,
+        0.4356640075082121
+      ]
+    ],
+    "seed": 20261209,
+    "warmup_per_chain": 8000,
+    "production_per_chain": 24000,
+    "thin": 4
+  },
+  "full_only": {
+    "logpost_modes": [
+      -736.1176435937771,
+      -736.1176435941104
+    ],
+    "successful_starts": [
+      true,
+      true
+    ],
+    "metric_eigen_min": 0.8644277039431196,
+    "metric_eigen_max": 571.7049247436579,
+    "production_acceptance_RW_and_t": [
+      [
+        0.2891354246365723,
+        0.5373284537968893
+      ],
+      [
+        0.2837786113450203,
+        0.5417390509280424
+      ],
+      [
+        0.2807625649913345,
+        0.5474881163202535
+      ],
+      [
+        0.2879648564720139,
+        0.5494118736686117
+      ]
+    ],
+    "seed": 20361209,
+    "warmup_per_chain": 8000,
+    "production_per_chain": 24000,
+    "thin": 4
+  }
+}

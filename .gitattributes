@@ -1,0 +1,3 @@
+# Keep the exact source snapshot, frozen model and scripts on all platforms.
+* -text
+*.npz binary
