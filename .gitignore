@@ -22,6 +22,15 @@
 !/analysis/road_comparisons.py
 !/analysis/road_figures.py
 !/analysis/sharing_structure.py
+!/checks/check_baseline.py
+!/checks/check_forecasts.py
+!/checks/check_hurdle.py
+!/checks/check_pairing.py
+!/checks/check_posterior.py
+!/checks/check_prior.py
+!/checks/check_severity.py
+!/checks/draw_forecast.py
+!/checks/draw_overview.py
 !/empirical_dec/PROTOCOL.md
 !/empirical_dec/data_2023_with_split.csv
 !/empirical_dec/empirical_analysis.py
